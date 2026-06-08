@@ -1,0 +1,15 @@
+/* Your Styles Here */
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+input, button {
+    padding: 8px;
+    margin: 5px;
+}
+
+img {
+    width: 250px;
+    margin: 10px;
+}
